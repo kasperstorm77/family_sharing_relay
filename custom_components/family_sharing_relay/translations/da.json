@@ -1,0 +1,39 @@
+{
+  "title": "Family Sharing Relay",
+  "config": {
+    "abort": {
+      "single_instance_allowed": "Relæet er allerede tilføjet."
+    },
+    "step": {
+      "user": {
+        "title": "Family Sharing Relay",
+        "description": "Lader en families telefoner lægge krypterede pakker her til hinanden. Home Assistant kan ikke læse dem. Der gemmes højst 10 MB for hver familie, i 30 dage.",
+        "data": {
+          "user": "Bruger"
+        },
+        "data_description": {
+          "user": "Brugeren, som appen Family Sharing logger ind med. Kun den bruger kan bruge relæet. En bruger uden administratorrettigheder er nok."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Family Sharing Relay",
+        "description": "Kun den valgte bruger kan bruge relæet. Det gemte bliver, når du vælger en anden.",
+        "data": {
+          "user": "Bruger"
+        },
+        "data_description": {
+          "user": "Brugeren, som appen Family Sharing logger ind med. Kun den bruger kan bruge relæet. En bruger uden administratorrettigheder er nok."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "open_failed": {
+      "message": "Kunne ikke åbne {path}: {error}"
+    }
+  }
+}

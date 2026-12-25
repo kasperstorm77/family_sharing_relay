@@ -1,0 +1,39 @@
+{
+  "title": "Family Sharing Relay",
+  "config": {
+    "abort": {
+      "single_instance_allowed": "The relay has already been added."
+    },
+    "step": {
+      "user": {
+        "title": "Family Sharing Relay",
+        "description": "Lets the phones of a family leave encrypted packets here for each other. Home Assistant can't read them. It keeps at most 10 MB for each family, for 30 days.",
+        "data": {
+          "user": "User"
+        },
+        "data_description": {
+          "user": "The user the Family Sharing app signs in with. Only this user can use the relay. A user without administrator rights is enough."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Family Sharing Relay",
+        "description": "Only the chosen user can use the relay. What is stored stays when you choose another one.",
+        "data": {
+          "user": "User"
+        },
+        "data_description": {
+          "user": "The user the Family Sharing app signs in with. Only this user can use the relay. A user without administrator rights is enough."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "open_failed": {
+      "message": "Could not open {path}: {error}"
+    }
+  }
+}
