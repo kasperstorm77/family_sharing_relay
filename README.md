@@ -12,8 +12,10 @@ are not online at the same time.
 - **It is small.** At most 10 MB for each family, for 30 days; the oldest go
   first. It has no entities or services, and reads nothing else in Home Assistant.
 
-The app is [in the App Store](https://apps.apple.com/app/id6762506598), but the
-version there can't use Home Assistant yet. That comes with version 1.4.0.
+**The app is coming soon for iPhone, iPad and Android**: version 1.4.0, the first
+that can use Home Assistant, in the App Store and Google Play. The version
+[in the App Store](https://apps.apple.com/app/id6762506598) today can't do it yet.
+[More about the app and Home Assistant](https://storm-ish.dk/family-sharing/#home-assistant).
 
 ## Goes well with Intelligent Shopping List
 
