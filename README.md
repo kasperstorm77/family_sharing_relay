@@ -4,6 +4,8 @@ An optional mailbox in Home Assistant for the *Family Sharing* app. The phones
 of a family leave small encrypted packets here for each other, for when they
 are not online at the same time.
 
+<a href="https://buymeacoffee.com/kstorm77"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="45"></a>
+
 - **Home Assistant can't read the packets.** The app encrypts them on the phone,
   with a key that is never sent here. An administrator can see how many there
   are, how large they are and when they came.
