@@ -1,12 +1,12 @@
 {
-  "title": "Family Sharing Relay",
+  "title": "Family sharing relay",
   "config": {
     "abort": {
       "single_instance_allowed": "Relæet er allerede tilføjet."
     },
     "step": {
       "user": {
-        "title": "Family Sharing Relay",
+        "title": "Family sharing relay",
         "description": "Lader en families telefoner lægge krypterede pakker her til hinanden. Home Assistant kan ikke læse dem. Der gemmes højst 10 MB for hver familie, i 30 dage.",
         "data": {
           "user": "Bruger"
@@ -20,7 +20,7 @@
   "options": {
     "step": {
       "init": {
-        "title": "Family Sharing Relay",
+        "title": "Family sharing relay",
         "description": "Kun den valgte bruger kan bruge relæet. Det gemte bliver, når du vælger en anden.",
         "data": {
           "user": "Bruger"

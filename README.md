@@ -1,4 +1,4 @@
-# Family Sharing Relay
+# Family sharing relay
 
 An optional mailbox in Home Assistant for the *Family Sharing* app. The phones
 of a family leave small encrypted packets here for each other, for when they
@@ -14,14 +14,25 @@ are not online at the same time.
 
 **The app is not released yet.** This page will say where to get it.
 
+## Goes well with Intelligent Shopping List
+
+[Intelligent Shopping List](https://github.com/kasperstorm77/intelligent_shopping_list)
+is another integration that the app can use: with it, the family's phones and
+your dashboards share the same shopping lists.
+
+The app and the two integrations are separate and don't need each other. Each
+works fully by itself, and you can add or remove any of them at any time.
+Together, the app syncs its shopping lists with Home Assistant through
+Intelligent Shopping List, and the rest between the phones through this relay.
+
 ## Installation
 
 1. In Home Assistant, go to **Settings → Marketplace**, open the menu (⋮) and
    choose **Custom repositories**. Add
    `https://github.com/kasperstorm77/family_sharing_relay` as an integration.
-2. Download **Family Sharing Relay** and restart Home Assistant.
+2. Download **Family sharing relay** and restart Home Assistant.
 3. Go to **Settings → Devices & services → Add integration**, choose **Family
-   Sharing Relay**, and choose the user the app signs in with. A user of its own,
+   sharing relay**, and choose the user the app signs in with. A user of its own,
    without administrator rights, is best. No other user can use the relay.
 
 Away from home, the phones need a Home Assistant they can reach from outside.

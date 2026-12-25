@@ -1,4 +1,4 @@
-"""Constants for the Family Sharing Relay integration."""
+"""Constants for the Family sharing relay integration."""
 
 from __future__ import annotations
 

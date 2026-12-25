@@ -22,7 +22,7 @@ from homeassistant.helpers.selector import (
 
 from .const import CONF_USER, DOMAIN
 
-TITLE = "Family Sharing Relay"
+TITLE = "Family sharing relay"
 
 
 async def _schema(hass: HomeAssistant) -> vol.Schema:

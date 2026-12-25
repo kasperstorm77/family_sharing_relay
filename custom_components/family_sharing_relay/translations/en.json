@@ -1,12 +1,12 @@
 {
-  "title": "Family Sharing Relay",
+  "title": "Family sharing relay",
   "config": {
     "abort": {
       "single_instance_allowed": "The relay has already been added."
     },
     "step": {
       "user": {
-        "title": "Family Sharing Relay",
+        "title": "Family sharing relay",
         "description": "Lets the phones of a family leave encrypted packets here for each other. Home Assistant can't read them. It keeps at most 10 MB for each family, for 30 days.",
         "data": {
           "user": "User"
@@ -20,7 +20,7 @@
   "options": {
     "step": {
       "init": {
-        "title": "Family Sharing Relay",
+        "title": "Family sharing relay",
         "description": "Only the chosen user can use the relay. What is stored stays when you choose another one.",
         "data": {
           "user": "User"

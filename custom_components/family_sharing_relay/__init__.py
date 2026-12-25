@@ -1,4 +1,4 @@
-"""Family Sharing Relay: passes on encrypted packets between a family's devices.
+"""Family sharing relay: passes on encrypted packets between a family's devices.
 
 The devices leave small encrypted packets here for each other, for when they
 are not online at the same time. Home Assistant has no key for them. Nothing
