@@ -12,7 +12,7 @@
           "user": "User"
         },
         "data_description": {
-          "user": "The user the Family Sharing app signs in with. Only this user can use the relay. A user without administrator rights is enough."
+          "user": "The user you sign in with in the Family Sharing app. Only this user can use the relay. It needs no administrator rights."
         }
       }
     }
@@ -26,7 +26,7 @@
           "user": "User"
         },
         "data_description": {
-          "user": "The user the Family Sharing app signs in with. Only this user can use the relay. A user without administrator rights is enough."
+          "user": "The user you sign in with in the Family Sharing app. Only this user can use the relay. It needs no administrator rights."
         }
       }
     }

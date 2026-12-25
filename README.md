@@ -12,7 +12,8 @@ are not online at the same time.
 - **It is small.** At most 10 MB for each family, for 30 days; the oldest go
   first. It has no entities or services, and reads nothing else in Home Assistant.
 
-**The app is not released yet.** This page will say where to get it.
+The app is [in the App Store](https://apps.apple.com/app/id6762506598), but the
+version there can't use Home Assistant yet. That comes with version 1.4.0.
 
 ## Goes well with Intelligent Shopping List
 
@@ -27,15 +28,53 @@ Intelligent Shopping List, and the rest between the phones through this relay.
 
 ## Installation
 
-1. In Home Assistant, go to **Settings → Marketplace**, open the menu (⋮) and
-   choose **Custom repositories**. Add
-   `https://github.com/kasperstorm77/family_sharing_relay` as an integration.
-2. Download **Family sharing relay** and restart Home Assistant.
-3. Go to **Settings → Devices & services → Add integration**, choose **Family
-   sharing relay**, and choose the user the app signs in with. A user of its own,
-   without administrator rights, is best. No other user can use the relay.
+<!-- ha-marketplace:exclude-start -->
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=kasperstorm77&repository=family_sharing_relay&category=integration)
 
-Away from home, the phones need a Home Assistant they can reach from outside.
+Or by hand: **Settings → Marketplace → Add from link**, enter
+`kasperstorm77/family_sharing_relay` and install it. Without the Marketplace,
+copy `custom_components/family_sharing_relay` into your
+`config/custom_components/` folder. Then restart Home Assistant.
+
+Needs Home Assistant 2026.11 or newer.
+<!-- ha-marketplace:exclude-end -->
+
+## Setup
+
+[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=family_sharing_relay)
+
+1. Go to **Settings → Devices & services → Add integration** and choose
+   *Family sharing relay*.
+2. Under **User**, choose the user you sign in with in the app. That is all: the
+   app finds the relay by itself.
+
+**There is only one sign-in.** The app signs in to Home Assistant once, and uses
+that for everything there: for this relay, and for Intelligent Shopping List if
+you have it. The relay has no password of its own. If you sign in to the app with
+another user later, choose that one here too, under the relay's cogwheel.
+
+### Which user?
+
+The family's phones share the sign-in. You can use your own account; that is the
+quickest. The phones can then do everything in Home Assistant that you can.
+
+A user just for the app needs no administrator rights, and you can remove it
+without locking anyone out:
+
+1. Go to **Settings → People**, open the **Users** tab and select **Add user**.
+2. Give it a display name such as `Family Sharing`, a username and a password
+   that you don't use anywhere else.
+3. Leave **Administrator** off.
+4. Leave **Local access only** off if the phones should also reach it away from
+   home. That needs a Home Assistant you can reach from outside.
+5. Select **Create**, sign in to the app with it, and choose it in the relay.
+
+Home Assistant can't limit a user to the relay: whoever has the sign-in can also
+see and control your devices, so only share it with people you trust with that.
+
+If a phone is lost, sign the app out in Home Assistant: with a user of its own,
+by deleting that user under **Users**; with your own account, by deleting the
+app's sign-in on your profile page, under **Security**.
 
 **To remove it**, delete the integration under **Devices & services**. This also
 deletes everything that is stored. Copies may remain in older backups of Home
