@@ -7,7 +7,7 @@
     "step": {
       "user": {
         "title": "Family sharing relay",
-        "description": "Lader en families telefoner lægge krypterede pakker her til hinanden. Home Assistant kan ikke læse dem. Der gemmes højst 10 MB for hver familie, i 30 dage.",
+        "description": "Lader en families telefoner lægge krypterede pakker her til hinanden. Home Assistant kan ikke læse dem. Der gemmes højst 20 MB for hver familie, i 30 dage.",
         "data": {
           "user": "Bruger"
         },

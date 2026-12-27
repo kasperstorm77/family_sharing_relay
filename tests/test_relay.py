@@ -229,8 +229,8 @@ async def test_the_oldest_go_when_it_is_full(entry, ws, monkeypatch) -> None:
 
 
 async def test_limits_on_boxes_and_speed(ws, monkeypatch) -> None:
-    for n in range(4):
-        assert (await ws("get", box=f"{n}" * 32))["success"]
+    for n in range(16):
+        assert (await ws("get", box=f"{n:032x}"))["success"]
     for command in ("get", "subscribe"):
         assert (await ws(command, box=A))["error"]["code"] == "too_many_boxes"
     assert (await ws("clear", box="0" * 32))["success"]

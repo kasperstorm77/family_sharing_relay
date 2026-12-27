@@ -11,7 +11,7 @@ are not online at the same time.
   are, how large they are and when they came.
 - **It is never needed.** The phones also exchange changes directly, and keep
   what they sent until the others have it.
-- **It is small.** At most 10 MB for each family, for 30 days; the oldest go
+- **It is small.** At most 20 MB for each family, for 30 days; the oldest go
   first. It has no entities or services, and reads nothing else in Home Assistant.
 
 **The app is coming soon for iPhone, iPad and Android**: version 1.4.0, the first
@@ -111,7 +111,7 @@ characters (0–9, a–f), chosen by the app.
   is restored. A device sees that a packet it sent was lost that way by asking
   for it: `get` with `after: seq - 1, limit: 1`.
 - A packet that was forgotten and is put again gets a new `seq`.
-- Limits: 64 kB (65,536 bytes) in a packet before base64, 10 MB in a box, 4
+- Limits: 64 kB (65,536 bytes) in a packet before base64, 10 MB in a box, 16
   boxes, 120 packets at once and 60 a minute after that.
 - Errors: `not_enabled`, `unauthorized`, `invalid_data`, `too_big`, `too_fast`,
   `too_many_boxes`, `storage_failed`, `invalid_format`. `unknown_command` means
