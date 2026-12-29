@@ -14,9 +14,11 @@ are not online at the same time.
 - **It is small.** At most 20 MB for each family, for 30 days; the oldest go
   first. It has no entities or services, and reads nothing else in Home Assistant.
 
-**The app is coming soon for iPhone, iPad and Android**: version 1.4.0, the first
-that can use Home Assistant, in the App Store and Google Play. The version
-[in the App Store](https://apps.apple.com/app/id6762506598) today can't do it yet.
+**The relay is ready to [install](#installation).** It does nothing by itself: it
+needs the Family Sharing app, version 1.9.0 or newer. On Android you can get that
+now by [joining the test](https://storm-ish.dk/family-sharing/). The version
+[in the App Store](https://apps.apple.com/app/id6762506598), 1.1.2, can't use
+Home Assistant yet.
 [More about the app and Home Assistant](https://storm-ish.dk/family-sharing/#home-assistant).
 
 ## Goes well with Intelligent Shopping List
@@ -33,12 +35,27 @@ Intelligent Shopping List, and the rest between the phones through this relay.
 ## Installation
 
 <!-- ha-marketplace:exclude-start -->
+You can install it today, in one of two ways. Both give you the same integration.
+
+**With the Marketplace** (HACS, built into Home Assistant): the easy way, and
+Home Assistant tells you when there is an update.
+
 [![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=kasperstorm77&repository=family_sharing_relay&category=integration)
 
-Or by hand: **Settings → Marketplace → Add from link**, enter
-`kasperstorm77/family_sharing_relay` and install it. Without the Marketplace,
-copy `custom_components/family_sharing_relay` into your
-`config/custom_components/` folder. Then restart Home Assistant.
+1. Select the button above, or go to **Settings → Marketplace → Add from link**
+   and enter `kasperstorm77/family_sharing_relay`. It doesn't come up in the
+   Marketplace's own search yet, so use the link.
+2. Install it and restart Home Assistant.
+
+**By hand**, without the Marketplace:
+
+1. Download *Source code (zip)* from the
+   [latest release](https://github.com/kasperstorm77/family_sharing_relay/releases/latest)
+   and unpack it.
+2. Copy the folder `custom_components/family_sharing_relay` into the
+   `custom_components` folder of your Home Assistant configuration. Make that
+   folder if it isn't there.
+3. Restart Home Assistant. To update later, do the same with the new release.
 
 Needs Home Assistant 2026.11 or newer.
 <!-- ha-marketplace:exclude-end -->
