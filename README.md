@@ -21,7 +21,10 @@ needs the [Family Sharing app](#get-the-app), version 1.9.0 or newer.
 
 You need version 1.9.0 or newer.
 
-- **Android** (7.0 or newer): now, in a free test that anyone can join. Use the
+- **iPhone and iPad** (iOS 15 or newer): [Family Sharing in the App Store](https://apps.apple.com/app/id6762506598).
+  It needs a subscription after 7 free days, one for the whole family. It is not
+  available in France or mainland China.
+- **Android** (7.0 or newer): in a free test that anyone can join. Use the
   Google account on your phone:
   1. [Join the tester group](https://groups.google.com/g/family-sharing-testers).
      You are a member at once.
@@ -32,9 +35,6 @@ You need version 1.9.0 or newer.
   It can take some hours before Google lets a new member in, and the test is not
   available in France. The developer can see the members' mail addresses; other
   members can't. [More about the test](https://storm-ish.dk/family-sharing/privacy.html#android-test).
-- **iPhone and iPad**: not yet. The version
-  [in the App Store](https://apps.apple.com/app/id6762506598), 1.1.2, can't use
-  Home Assistant.
 
 [More about the app and Home Assistant](https://storm-ish.dk/family-sharing/#home-assistant).
 
