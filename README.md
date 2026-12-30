@@ -15,10 +15,27 @@ are not online at the same time.
   first. It has no entities or services, and reads nothing else in Home Assistant.
 
 **The relay is ready to [install](#installation).** It does nothing by itself: it
-needs the Family Sharing app, version 1.9.0 or newer. On Android you can get that
-now by [joining the test](https://storm-ish.dk/family-sharing/). The version
-[in the App Store](https://apps.apple.com/app/id6762506598), 1.1.2, can't use
-Home Assistant yet.
+needs the [Family Sharing app](#get-the-app), version 1.9.0 or newer.
+
+## Get the app
+
+You need version 1.9.0 or newer.
+
+- **Android** (7.0 or newer): now, in a free test that anyone can join. Use the
+  Google account on your phone:
+  1. [Join the tester group](https://groups.google.com/g/family-sharing-testers).
+     You are a member at once.
+  2. [Accept the test](https://play.google.com/apps/testing/dk.stormstyrken.familysharing).
+  3. [Install Family Sharing](https://play.google.com/store/apps/details?id=dk.stormstyrken.familysharing)
+     from Google Play. The page only opens for testers, and a search doesn't find it.
+
+  It can take some hours before Google lets a new member in, and the test is not
+  available in France. The developer can see the members' mail addresses; other
+  members can't. [More about the test](https://storm-ish.dk/family-sharing/privacy.html#android-test).
+- **iPhone and iPad**: not yet. The version
+  [in the App Store](https://apps.apple.com/app/id6762506598), 1.1.2, can't use
+  Home Assistant.
+
 [More about the app and Home Assistant](https://storm-ish.dk/family-sharing/#home-assistant).
 
 ## Goes well with Intelligent Shopping List
