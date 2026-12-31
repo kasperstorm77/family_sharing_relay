@@ -59,9 +59,8 @@ Home Assistant tells you when there is an update.
 
 [![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=kasperstorm77&repository=family_sharing_relay&category=integration)
 
-1. Select the button above, or go to **Settings → Marketplace → Add from link**
-   and enter `kasperstorm77/family_sharing_relay`. It doesn't come up in the
-   Marketplace's own search yet, so use the link.
+1. Go to **Settings → Marketplace** and search for *Family sharing relay*, or
+   select the button above.
 2. Install it and restart Home Assistant.
 
 **By hand**, without the Marketplace:
